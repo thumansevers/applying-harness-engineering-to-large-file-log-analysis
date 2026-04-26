@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/build-passing-success" alt="Build Status"/>
   <img src="https://img.shields.io/badge/release-2026.03.31-blue" alt="Release"/>
-  <img src="https://img.shields.io/badge/license-BSL%201.1-green" alt="License"/>
   <img src="https://img.shields.io/badge/requires-Codex%20CLI-orange" alt="Requires Codex CLI"/>
 </p>
 
@@ -196,11 +195,3 @@ Workspace path: ~/my-project
 **服务能启动，但评估仍然失败**
 
 运行 `python3 scripts/harness_service.py ~/my-project status` 检查服务状态，然后查看 `logs/service.log` 获取详细错误信息。
-
----
-
-## 📄 许可证
-
-本项目以 [Business Source License 1.1](https://github.com/thu-nmrc/OpenHarness/blob/main/LICENSE) 形式提供源码可见许可。
-
-可免费用于学术、研究和非商业用途。商业使用需要单独授权，请联系 [syycy2021@gmail.com](mailto:syycy2021@gmail.com)。

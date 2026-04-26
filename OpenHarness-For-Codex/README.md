@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/build-passing-success" alt="Build Status"/>
   <img src="https://img.shields.io/badge/release-2026.03.31-blue" alt="Release"/>
-  <img src="https://img.shields.io/badge/license-BSL%201.1-green" alt="License"/>
   <img src="https://img.shields.io/badge/requires-Codex%20CLI-orange" alt="Requires Codex CLI"/>
 </p>
 
@@ -196,10 +195,3 @@ Verify Codex CLI is in your PATH: `which codex`. If using a different Agent CLI 
 
 Run `python3 scripts/harness_service.py ~/my-project status` to check service state, then inspect `logs/service.log` for detailed errors.
 
----
-
-## 📄 License
-
-Source-available under [Business Source License 1.1](https://github.com/thu-nmrc/OpenHarness/blob/main/LICENSE).
-
-Free for academic, research, and non-commercial use. Commercial use requires a separate license — contact [syycy2021@gmail.com](mailto:syycy2021@gmail.com).
