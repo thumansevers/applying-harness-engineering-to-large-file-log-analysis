@@ -1,0 +1,10 @@
+2026-04-15 10:00:00 INFO Boot sequence started
+2026-04-15 10:00:01 WARN Retrying dependency warmup
+2026-04-15 10:00:02 ERROR Database connection refused for primary cluster
+2026-04-15 10:00:03 ERROR Database connection refused for primary cluster
+2026-04-15 10:00:04 ERROR Request timeout while calling profile service
+2026-04-15 10:00:05 FATAL Out of memory while processing shard 7
+2026-04-15 10:00:06 Traceback (most recent call last):
+2026-04-15 10:00:07   File "worker.py", line 10, in <module>
+2026-04-15 10:00:08 MemoryError: unable to allocate buffer
+2026-04-15 10:00:09 ERROR authentication failed for internal-api token

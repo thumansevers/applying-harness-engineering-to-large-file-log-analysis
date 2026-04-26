@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local virtual environments
+.venv/
+venv/
+
+# Generated outputs and packaged artifacts
+log-pdf-demo/deliverables/
+log-pdf-demo/logs/
+log-pdf-demo/project_src/output/
+
+# Local backup metadata used when detaching nested repositories
+.repo-backups/
+
+# Safety: never publish any embedded Git metadata backups
+**/.git.embedded-backup/
